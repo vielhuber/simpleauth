@@ -59,7 +59,7 @@ jobs:
                   root-password: 'root'
 
             - name: Install Composer
-              run: composer install --no-interaction
+              run: test -f composer.lock && composer install --no-interaction
 
             - name: Create .env file (if needed)
               run: |
