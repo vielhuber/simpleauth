@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "fa7f6c2dddb13cc48ccd3a917e48b6ee",
+    "content-hash": "c8b47ce2b01794ed37eac53d508eb6bf",
     "packages": [
         {
             "name": "brick/math",
@@ -5072,16 +5072,16 @@
         },
         {
             "name": "vielhuber/stringhelper",
-            "version": "7.6.0",
+            "version": "8.0.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/vielhuber/stringhelper.git",
-                "reference": "03aefd4b1b6a7b9bfc676034d508030d9e010d89"
+                "reference": "aa5a5d727df5242b675e8687a1cc539bef584d09"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/vielhuber/stringhelper/zipball/03aefd4b1b6a7b9bfc676034d508030d9e010d89",
-                "reference": "03aefd4b1b6a7b9bfc676034d508030d9e010d89",
+                "url": "https://api.github.com/repos/vielhuber/stringhelper/zipball/aa5a5d727df5242b675e8687a1cc539bef584d09",
+                "reference": "aa5a5d727df5242b675e8687a1cc539bef584d09",
                 "shasum": ""
             },
             "require": {
@@ -5107,10 +5107,10 @@
             "description": "Collection of useful shorthand string related functions in PHP.",
             "support": {
                 "issues": "https://github.com/vielhuber/stringhelper/issues",
-                "source": "https://github.com/vielhuber/stringhelper/tree/7.6.0"
+                "source": "https://github.com/vielhuber/stringhelper/tree/8.0.2"
             },
-            "time": "2026-12-10T14:43:53+00:00",
-            "published-time": "2026-12-10T14:47:33+00:00"
+            "time": "2026-12-22T08:11:38+00:00",
+            "published-time": "2026-12-22T08:11:56+00:00"
         },
         {
             "name": "vlucas/phpdotenv",
